@@ -1,0 +1,5 @@
+#define IDI_TRAYSYM 101
+#define SYMBOLS_YAML 102
+
+IDI_TRAYSYM ICON "icon.ico"
+SYMBOLS_YAML RCDATA "symbols.yaml"
