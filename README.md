@@ -1,5 +1,11 @@
 <h1><img src="media/logo.svg" height="24px"> TraySym</h1>
 <img src="media/sampleMenu.png" align="right" height="272">
+
+[![Platform: Windows](https://img.shields.io/badge/Platform-Windows-blue.svg)](#installation)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub Release](https://img.shields.io/github/v/release/munr0/TraySym)](https://github.com/munr0/TraySym/releases/latest)
+[![GitHub Downloads](https://img.shields.io/github/downloads/munr0/TraySym/total)](https://github.com/munr0/TraySym/releases)
+
 <br>
 A lightweight (~44 KB), modern, customizable Windows system <br>tray application for quick insertion of Unicode symbols and more.
 <br><br>
