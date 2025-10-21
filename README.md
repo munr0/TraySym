@@ -10,7 +10,7 @@
 A lightweight (~44 KB), modern, customizable Windows system <br>tray application for quick insertion of Unicode symbols and more.
 <br><br>
 TraySym builds to a standalone executable with all resources <br>embedded—no dependencies required at runtime.
-<br><br><br><br><br>
+<br clear="both">
 
 ## Installation
 
@@ -30,7 +30,6 @@ TraySym builds to a standalone executable with all resources <br>embedded—no d
 1. Customize `symbols.yaml` (see [Customization](#customization))
 1. Build and run/install using `build.bat`
     ```cmd
-    cd CLONELOCATION/TraySym
     .\build.bat
     ```
 1. Add to startup at Windows Settings > Apps > Startup > traysym.exe (enable)
